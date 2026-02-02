@@ -73,8 +73,8 @@ def parse_decoder(parser):
         
         # Decoder defaults
         out_path="results/patterns.p",
-        n_neighborhoods=100,
-        n_trials=100,
+        n_neighborhoods=20000,
+        n_trials=5000,
         decode_thresh=0.5,
         radius=3,
         subgraph_sample_size=0,
@@ -82,9 +82,9 @@ def parse_decoder(parser):
         skip="learnable",
         graph_type="directed",
         min_pattern_size=3,
-        max_pattern_size=5,
-        min_neighborhood_size=2,
-        max_neighborhood_size=3,
+        max_pattern_size=8,
+        min_neighborhood_size=19,
+        max_neighborhood_size=29,
         search_strategy="greedy",
         out_batch_size=3,
         node_anchored=True,
