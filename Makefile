@@ -1,4 +1,4 @@
-DATASET=metta.pkl
+DATASET=string_ppi_un.pkl
 COUNTS=results/
 
 .PHONY: all matcher miner counter analyze
@@ -9,7 +9,7 @@ matcher:
 	python -m subgraph_matching.train --node_anchored
 
 miner:
-	python -m subgraph_mining.decoder --dataset=$(DATASET) --node_anchored
+	python -m subgraph_mining.decoder --dataset=$(DATASET) --node_anchored --visualize_instances
 
 counter:
 	python -m analyze.count_patterns --dataset=$(DATASET) --out_path=results/counts.json --node_anchored --graph_type=directed
